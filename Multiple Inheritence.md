@@ -60,7 +60,5 @@ else:
 
 ## Output Example
 <img width="300" height="117" alt="image" src="https://github.com/user-attachments/assets/6d00b3aa-7325-4d9a-a039-c123f76f2602" />
-## Result
-Thus,To write a Python program to calculate **Add, Sub & Division** using **Multiple Inheritance** is done.
 
 
