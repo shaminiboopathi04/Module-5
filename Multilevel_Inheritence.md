@@ -71,7 +71,4 @@ print("Location:", obj.getLocation())
 
 ## Sample Output
 <img width="313" height="167" alt="image" src="https://github.com/user-attachments/assets/aa713b29-fbd3-48fa-9375-77556430abb4" />
-## Result
-Thus,To write a Python program that uses multilevel inheritance to get and display a person’s name, age, and location is done.
-
 
